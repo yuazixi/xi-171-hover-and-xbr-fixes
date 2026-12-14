@@ -1,0 +1,1476 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FGenericCrashContext>
+<RuntimeProperties>
+<CrashVersion>3</CrashVersion>
+<ExecutionGuid>F96B715E4106DD703A8AE3867C6ED8B6</ExecutionGuid>
+<CrashGUID>UECC-Windows-137B4C1749338B360EE17DA97EA0B322_0000</CrashGUID>
+<IsEnsure>false</IsEnsure>
+<IsStall>false</IsStall>
+<IsAssert>false</IsAssert>
+<CrashType>Crash</CrashType>
+<ErrorMessage>Unhandled Exception: EXCEPTION_ACCESS_VIOLATION reading address 0x0000000b0000002f</ErrorMessage>
+<CrashReporterMessage></CrashReporterMessage>
+<CrashReporterMessage>Attended</CrashReporterMessage>
+<ProcessId>19440</ProcessId>
+<SecondsSinceStart>895</SecondsSinceStart>
+<IsInternalBuild>false</IsInternalBuild>
+<IsPerforceBuild>false</IsPerforceBuild>
+<IsWithDebugInfo>true</IsWithDebugInfo>
+<IsSourceDistribution>false</IsSourceDistribution>
+<GameName>ACE COMBAT 8 : WINGS OF THEVE</GameName>
+<ExecutableName>AceCombat8</ExecutableName>
+<BuildConfiguration>Shipping</BuildConfiguration>
+<GameSessionID></GameSessionID>
+<PlatformName>Windows</PlatformName>
+<PlatformFullName>Windows</PlatformFullName>
+<PlatformNameIni>Windows</PlatformNameIni>
+<EngineMode>Game</EngineMode>
+<EngineModeEx>Unset</EngineModeEx>
+<DeploymentName></DeploymentName>
+<EngineVersion>5.4.3-0+UE5</EngineVersion>
+<EngineCompatibleVersion>5.4.3-0+UE5</EngineCompatibleVersion>
+<CommandLine> -eac-nop-loaded -nosplash</CommandLine>
+<LanguageLCID>0</LanguageLCID>
+<AppDefaultLocale>zh-CN</AppDefaultLocale>
+<BuildVersion>UE5-CL-0</BuildVersion>
+<Symbols>UE5-CL-0-Win64-Shipping</Symbols>
+<IsUERelease>true</IsUERelease>
+<IsRequestingExit>false</IsRequestingExit>
+<UserName></UserName>
+<BaseDir>E:/SteamLibrary/steamapps/common/ACE COMBAT 8/Game/Binaries/Win64/</BaseDir>
+<RootDir>E:/SteamLibrary/steamapps/common/ACE COMBAT 8/</RootDir>
+<MachineId>48F4E8C94B7ABA8054E376B4A0F0A260</MachineId>
+<LoginId>48f4e8c94b7aba8054e376b4a0f0a260</LoginId>
+<EpicAccountId>28ecadf65f8e4a0686fcc825feec1eb2</EpicAccountId>
+<SourceContext></SourceContext>
+<UserDescription></UserDescription>
+<UserActivityHint></UserActivityHint>
+<CrashDumpMode>0</CrashDumpMode>
+<GameStateName>LiveGameState</GameStateName>
+<Misc.NumberOfCores>16</Misc.NumberOfCores>
+<Misc.NumberOfCoresIncludingHyperthreads>32</Misc.NumberOfCoresIncludingHyperthreads>
+<Misc.Is64bitOperatingSystem>1</Misc.Is64bitOperatingSystem>
+<Misc.CPUVendor>AuthenticAMD</Misc.CPUVendor>
+<Misc.CPUBrand>AMD Ryzen 9 8940HX with Radeon Graphics        </Misc.CPUBrand>
+<Misc.PrimaryGPUBrand>NVIDIA GeForce RTX 5060 Laptop GPU</Misc.PrimaryGPUBrand>
+<Misc.OSVersionMajor>Windows 11 (24H2) [10.0.26100.4652]</Misc.OSVersionMajor>
+<Misc.OSVersionMinor></Misc.OSVersionMinor>
+<Misc.AnticheatProvider></Misc.AnticheatProvider>
+<MemoryStats.TotalPhysical>16337629184</MemoryStats.TotalPhysical>
+<MemoryStats.TotalVirtual>41033691136</MemoryStats.TotalVirtual>
+<MemoryStats.PageSize>4096</MemoryStats.PageSize>
+<MemoryStats.TotalPhysicalGB>16</MemoryStats.TotalPhysicalGB>
+<MemoryStats.AvailablePhysical>0</MemoryStats.AvailablePhysical>
+<MemoryStats.AvailableVirtual>0</MemoryStats.AvailableVirtual>
+<MemoryStats.UsedPhysical>0</MemoryStats.UsedPhysical>
+<MemoryStats.PeakUsedPhysical>0</MemoryStats.PeakUsedPhysical>
+<MemoryStats.UsedVirtual>0</MemoryStats.UsedVirtual>
+<MemoryStats.PeakUsedVirtual>0</MemoryStats.PeakUsedVirtual>
+<MemoryStats.bIsOOM>0</MemoryStats.bIsOOM>
+<MemoryStats.OOMAllocationSize>0</MemoryStats.OOMAllocationSize>
+<MemoryStats.OOMAllocationAlignment>0</MemoryStats.OOMAllocationAlignment>
+<NumMinidumpFramesToIgnore>0</NumMinidumpFramesToIgnore>
+<CallStack></CallStack>
+<PCallStack>
+
+AceCombat8  0x0000000140000000 + 55cd05b         
+AceCombat8  0x0000000140000000 + 1aa0681         
+UE4SS       0x00007ffb12150000 + 462327          
+UE4SS       0x00007ffb12150000 + 2c36ba          
+UE4SS       0x00007ffb12150000 + b98054          
+UE4SS       0x00007ffb12150000 + b9cddc          
+UE4SS       0x00007ffb12150000 + c6ca6e          
+UE4SS       0x00007ffb12150000 + c6bc5a          
+UE4SS       0x00007ffb12150000 + c7773b          
+UE4SS       0x00007ffb12150000 + c6b439          
+UE4SS       0x00007ffb12150000 + c6c1c3          
+UE4SS       0x00007ffb12150000 + c6ba84          
+UE4SS       0x00007ffb12150000 + c63b3c          
+UE4SS       0x00007ffb12150000 + c7c431          
+UE4SS       0x00007ffb12150000 + c6ca6e          
+UE4SS       0x00007ffb12150000 + c6bc70          
+UE4SS       0x00007ffb12150000 + c7773b          
+UE4SS       0x00007ffb12150000 + c6b439          
+UE4SS       0x00007ffb12150000 + c6c1c3          
+UE4SS       0x00007ffb12150000 + c6ba84          
+UE4SS       0x00007ffb12150000 + c63b3c          
+UE4SS       0x00007ffb12150000 + b99705          
+UE4SS       0x00007ffb12150000 + 312c9b          
+UE4SS       0x00007ffb12150000 + 2fb1c5          
+UE4SS       0x00007ffb12150000 + 45843a          
+UE4SS       0x00007ffb12150000 + 461c2a          
+AceCombat8  0x0000000140000000 + 4d194cd         
+AceCombat8  0x0000000140000000 + 4d085fc         
+AceCombat8  0x0000000140000000 + 4d1cf7a         
+AceCombat8  0x0000000140000000 + 4d1d90f         
+AceCombat8  0x0000000140000000 + 4d1d9eb         
+AceCombat8  0x0000000140000000 + a8db826         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</PCallStack>
+<PCallStackHash>6BA6E8C5A09D0040D7C126CA5EB14083B21F3863</PCallStackHash>
+<Threads><Thread><CallStack>ntdll         0x00007ffc201e0000 + 161e54          
+KERNELBASE    0x00007ffc1d810000 + 4cbbf           
+AceCombat8    0x0000000140000000 + 187f748         
+AceCombat8    0x0000000140000000 + a920d87         
+VCRUNTIME140  0x00007ffbfc4b0000 + 1a9c0           
+ntdll         0x00007ffc201e0000 + 16650f          
+ntdll         0x00007ffc201e0000 + 74527           
+ntdll         0x00007ffc201e0000 + 165e4e          
+AceCombat8    0x0000000140000000 + 55cd05b         
+AceCombat8    0x0000000140000000 + 1aa0681         
+UE4SS         0x00007ffb12150000 + 462327          
+UE4SS         0x00007ffb12150000 + 2c36ba          
+UE4SS         0x00007ffb12150000 + b98054          
+UE4SS         0x00007ffb12150000 + b9cddc          
+UE4SS         0x00007ffb12150000 + c6ca6e          
+UE4SS         0x00007ffb12150000 + c6bc5a          
+UE4SS         0x00007ffb12150000 + c7773b          
+UE4SS         0x00007ffb12150000 + c6b439          
+UE4SS         0x00007ffb12150000 + c6c1c3          
+UE4SS         0x00007ffb12150000 + c6ba84          
+UE4SS         0x00007ffb12150000 + c63b3c          
+UE4SS         0x00007ffb12150000 + c7c431          
+UE4SS         0x00007ffb12150000 + c6ca6e          
+UE4SS         0x00007ffb12150000 + c6bc70          
+UE4SS         0x00007ffb12150000 + c7773b          
+UE4SS         0x00007ffb12150000 + c6b439          
+UE4SS         0x00007ffb12150000 + c6c1c3          
+UE4SS         0x00007ffb12150000 + c6ba84          
+UE4SS         0x00007ffb12150000 + c63b3c          
+UE4SS         0x00007ffb12150000 + b99705          
+UE4SS         0x00007ffb12150000 + 312c9b          
+UE4SS         0x00007ffb12150000 + 2fb1c5          
+UE4SS         0x00007ffb12150000 + 45843a          
+UE4SS         0x00007ffb12150000 + 461c2a          
+AceCombat8    0x0000000140000000 + 4d194cd         
+AceCombat8    0x0000000140000000 + 4d085fc         
+AceCombat8    0x0000000140000000 + 4d1cf7a         
+AceCombat8    0x0000000140000000 + 4d1d90f         
+AceCombat8    0x0000000140000000 + 4d1d9eb         
+AceCombat8    0x0000000140000000 + a8db826         
+KERNEL32      0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>true</IsCrashed>
+<Registers></Registers>
+<ThreadID>27276</ThreadID>
+<ThreadName>GameThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 162454          
+ntdll       0x00007ffc201e0000 + ddad4           
+KERNELBASE  0x00007ffc1d810000 + 76671           
+AceCombat8  0x0000000140000000 + 1898f33         
+AceCombat8  0x0000000140000000 + 9155090         
+AceCombat8  0x0000000140000000 + 91563bc         
+AceCombat8  0x0000000140000000 + feb65da         
+AceCombat8  0x0000000140000000 + 90016d3         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>22296</ThreadID>
+<ThreadName>ElectraPlayer::MP4 streamer</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 162454          
+ntdll       0x00007ffc201e0000 + ddad4           
+KERNELBASE  0x00007ffc1d810000 + 76671           
+AceCombat8  0x0000000140000000 + 1898f33         
+AceCombat8  0x0000000140000000 + 90148c2         
+AceCombat8  0x0000000140000000 + feb65da         
+AceCombat8  0x0000000140000000 + 90016d3         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>5164</ThreadID>
+<ThreadName>ElectraPlayer::Video decoder</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 162454          
+ntdll       0x00007ffc201e0000 + ddad4           
+KERNELBASE  0x00007ffc1d810000 + 76671           
+AceCombat8  0x0000000140000000 + 1898f33         
+AceCombat8  0x0000000140000000 + 9155090         
+AceCombat8  0x0000000140000000 + 91563bc         
+AceCombat8  0x0000000140000000 + feb65da         
+AceCombat8  0x0000000140000000 + 90016d3         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>31512</ThreadID>
+<ThreadName>ElectraPlayer::MP4 streamer</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 8faaa5f         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>12832</ThreadID>
+<ThreadName>ElectraHTTPStream</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 90823e0         
+AceCombat8  0x0000000140000000 + 16ce976         
+AceCombat8  0x0000000140000000 + 90016d3         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>33548</ThreadID>
+<ThreadName>ElectraPlayer::SharedWorker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 8fe55a9         
+AceCombat8  0x0000000140000000 + 9082e1c         
+AceCombat8  0x0000000140000000 + 16ce976         
+AceCombat8  0x0000000140000000 + 90016d3         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>2572</ThreadID>
+<ThreadName>ElectraPlayer::EventDispatch</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>31220</ThreadID>
+<ThreadName>Foreground Worker #0</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>26904</ThreadID>
+<ThreadName>Foreground Worker #1</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>23180</ThreadID>
+<ThreadName>Background Worker #2</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>33088</ThreadID>
+<ThreadName>Background Worker #3</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>17108</ThreadID>
+<ThreadName>Background Worker #4</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>12496</ThreadID>
+<ThreadName>Background Worker #5</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>7816</ThreadID>
+<ThreadName>Background Worker #6</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>29320</ThreadID>
+<ThreadName>Background Worker #7</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>18248</ThreadID>
+<ThreadName>Background Worker #8</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>26640</ThreadID>
+<ThreadName>Background Worker #9</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>25804</ThreadID>
+<ThreadName>Background Worker #10</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>27692</ThreadID>
+<ThreadName>Background Worker #11</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>13960</ThreadID>
+<ThreadName>Background Worker #12</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>27556</ThreadID>
+<ThreadName>Background Worker #13</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>29768</ThreadID>
+<ThreadName>Background Worker #14</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>6996</ThreadID>
+<ThreadName>Background Worker #15</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>33648</ThreadID>
+<ThreadName>Background Worker #16</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>4780</ThreadID>
+<ThreadName>Background Worker #17</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>15440</ThreadID>
+<ThreadName>Background Worker #18</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>13180</ThreadID>
+<ThreadName>Background Worker #19</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>26612</ThreadID>
+<ThreadName>Background Worker #20</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>4996</ThreadID>
+<ThreadName>Background Worker #21</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>13428</ThreadID>
+<ThreadName>Background Worker #22</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>17884</ThreadID>
+<ThreadName>Background Worker #23</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>28912</ThreadID>
+<ThreadName>Background Worker #24</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>24744</ThreadID>
+<ThreadName>Background Worker #25</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>17324</ThreadID>
+<ThreadName>Background Worker #26</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>7864</ThreadID>
+<ThreadName>Background Worker #27</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>33528</ThreadID>
+<ThreadName>Background Worker #28</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16b8779         
+AceCombat8  0x0000000140000000 + 16ceb60         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>16396</ThreadID>
+<ThreadName>Background Worker #29</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>27356</ThreadID>
+<ThreadName>BackgroundThreadPool #0</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>29720</ThreadID>
+<ThreadName>BackgroundThreadPool #1</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 162454          
+ntdll       0x00007ffc201e0000 + ddad4           
+KERNELBASE  0x00007ffc1d810000 + 76671           
+AceCombat8  0x0000000140000000 + 17250cd         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>33608</ThreadID>
+<ThreadName>FHeartBeatThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 162454          
+ntdll       0x00007ffc201e0000 + ddad4           
+KERNELBASE  0x00007ffc1d810000 + 76671           
+AceCombat8  0x0000000140000000 + 1898f33         
+AceCombat8  0x0000000140000000 + 3e1f714         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>27564</ThreadID>
+<ThreadName>FMediaTicker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 162454          
+ntdll       0x00007ffc201e0000 + ddad4           
+KERNELBASE  0x00007ffc1d810000 + 76671           
+AceCombat8  0x0000000140000000 + 1f0cc93         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>15544</ThreadID>
+<ThreadName>HttpManagerThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 50ac146         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>28428</ThreadID>
+<ThreadName>OnlineAsyncTaskThreadSteam DefaultInstance</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 165a24          
+ntdll       0x00007ffc201e0000 + 3a303           
+KERNELBASE  0x00007ffc1d810000 + e4ba8           
+AceCombat8  0x0000000140000000 + 17c727d         
+AceCombat8  0x0000000140000000 + 16b99a5         
+AceCombat8  0x0000000140000000 + 1824a3f         
+AceCombat8  0x0000000140000000 + 1723de4         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>6908</ThreadID>
+<ThreadName>OutputDeviceRedirector</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>9108</ThreadID>
+<ThreadName>IOThreadPool #0</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>8872</ThreadID>
+<ThreadName>IOThreadPool #1</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>23348</ThreadID>
+<ThreadName>IOThreadPool #2</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>12236</ThreadID>
+<ThreadName>IOThreadPool #3</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 27e4712         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>26260</ThreadID>
+<ThreadName>IoService</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 179a462         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>8152</ThreadID>
+<ThreadName>IoDispatcher</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16ba35b         
+AceCombat8  0x0000000140000000 + 1d420a9         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>18616</ThreadID>
+<ThreadName>SlateThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 34e8025         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>7512</ThreadID>
+<ThreadName>RHIInterruptThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 34e8025         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>21364</ThreadID>
+<ThreadName>RHISubmissionThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16ba35b         
+AceCombat8  0x0000000140000000 + 36dd5b1         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>8352</ThreadID>
+<ThreadName>RHIThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16ba35b         
+AceCombat8  0x0000000140000000 + 36dd858         
+AceCombat8  0x0000000140000000 + 36ddc39         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>31000</ThreadID>
+<ThreadName>RenderThread 0</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 162454          
+ntdll       0x00007ffc201e0000 + ddad4           
+KERNELBASE  0x00007ffc1d810000 + 76671           
+AceCombat8  0x0000000140000000 + 1898f33         
+AceCombat8  0x0000000140000000 + 36ddde7         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>29444</ThreadID>
+<ThreadName>RTHeartBeat 0</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>28796</ThreadID>
+<ThreadName>PSOPrecompilePool #0</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>25184</ThreadID>
+<ThreadName>PSOPrecompilePool #1</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>8408</ThreadID>
+<ThreadName>PSOPrecompilePool #2</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>7676</ThreadID>
+<ThreadName>PSOPrecompilePool #3</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>13912</ThreadID>
+<ThreadName>PSOPrecompilePool #4</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30188</ThreadID>
+<ThreadName>PSOPrecompilePool #5</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>31292</ThreadID>
+<ThreadName>PSOPrecompilePool #6</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>20192</ThreadID>
+<ThreadName>PSOPrecompilePool #7</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>11280</ThreadID>
+<ThreadName>PSOPrecompilePool #8</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>29868</ThreadID>
+<ThreadName>PSOPrecompilePool #9</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>31524</ThreadID>
+<ThreadName>PSOPrecompilePool #10</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>33508</ThreadID>
+<ThreadName>PSOPrecompilePool #11</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>18148</ThreadID>
+<ThreadName>PSOPrecompilePool #12</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>27264</ThreadID>
+<ThreadName>PSOPrecompilePool #13</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>12364</ThreadID>
+<ThreadName>PSOPrecompilePool #14</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30600</ThreadID>
+<ThreadName>PSOPrecompilePool #15</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>30576</ThreadID>
+<ThreadName>PSOPrecompilePool #16</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>5952</ThreadID>
+<ThreadName>PSOPrecompilePool #17</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>31376</ThreadID>
+<ThreadName>PSOPrecompilePool #18</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>29340</ThreadID>
+<ThreadName>PSOPrecompilePool #19</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>3964</ThreadID>
+<ThreadName>PSOPrecompilePool #20</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>3900</ThreadID>
+<ThreadName>PSOPrecompilePool #21</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>33512</ThreadID>
+<ThreadName>PSOPrecompilePool #22</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 17296ce         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>19164</ThreadID>
+<ThreadName>PSOPrecompilePool #23</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 8fe55a9         
+AceCombat8  0x0000000140000000 + 900144d         
+AceCombat8  0x0000000140000000 + 90016d3         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>9340</ThreadID>
+<ThreadName>Electra::ExecAsync</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 16ba35b         
+AceCombat8  0x0000000140000000 + 582f5f9         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>12348</ThreadID>
+<ThreadName>NiagaraThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899269         
+AceCombat8  0x0000000140000000 + 195b3b7         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>11012</ThreadID>
+<ThreadName>FAsyncLoadingThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 78bdd42         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>26568</ThreadID>
+<ThreadName>LiveSoundBankThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 162454          
+ntdll       0x00007ffc201e0000 + ddad4           
+KERNELBASE  0x00007ffc1d810000 + 76671           
+AceCombat8  0x0000000140000000 + 1898f33         
+AceCombat8  0x0000000140000000 + 4baa8c0         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>12876</ThreadID>
+<ThreadName>ScreenSaverInhibitor</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 26fe777         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>13164</ThreadID>
+<ThreadName>AudioMixerNullCallbackThread</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 26fe314         
+AceCombat8  0x0000000140000000 + 26fe3e7         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>7380</ThreadID>
+<ThreadName>AudioMixerRenderThread(1)</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899205         
+AceCombat8  0x0000000140000000 + 61de99c         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>3988</ThreadID>
+<ThreadName>FManaTicker</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 161e54          
+KERNELBASE  0x00007ffc1d810000 + 4cbbf           
+AceCombat8  0x0000000140000000 + 1899269         
+AceCombat8  0x0000000140000000 + 19c9552         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>31100</ThreadID>
+<ThreadName>FAsyncPurge</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 162454          
+ntdll       0x00007ffc201e0000 + ddad4           
+KERNELBASE  0x00007ffc1d810000 + 76671           
+AceCombat8  0x0000000140000000 + 1898f33         
+AceCombat8  0x0000000140000000 + 90148c2         
+AceCombat8  0x0000000140000000 + feb65da         
+AceCombat8  0x0000000140000000 + 90016d3         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>18944</ThreadID>
+<ThreadName>ElectraPlayer::Video decoder</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 162454          
+ntdll       0x00007ffc201e0000 + ddad4           
+KERNELBASE  0x00007ffc1d810000 + 76671           
+AceCombat8  0x0000000140000000 + 1898f33         
+AceCombat8  0x0000000140000000 + 90148c2         
+AceCombat8  0x0000000140000000 + feb65da         
+AceCombat8  0x0000000140000000 + 90016d3         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>9448</ThreadID>
+<ThreadName>ElectraPlayer::Video decoder</ThreadName>
+</Thread>
+<Thread><CallStack>ntdll       0x00007ffc201e0000 + 162454          
+ntdll       0x00007ffc201e0000 + ddad4           
+KERNELBASE  0x00007ffc1d810000 + 76671           
+AceCombat8  0x0000000140000000 + 1898f33         
+AceCombat8  0x0000000140000000 + 9155090         
+AceCombat8  0x0000000140000000 + 91563bc         
+AceCombat8  0x0000000140000000 + feb65da         
+AceCombat8  0x0000000140000000 + 90016d3         
+AceCombat8  0x0000000140000000 + 189e246         
+AceCombat8  0x0000000140000000 + 189e09c         
+KERNEL32    0x00007ffc1ed50000 + 2e8d7           
+</CallStack>
+<IsCrashed>false</IsCrashed>
+<Registers></Registers>
+<ThreadID>16424</ThreadID>
+<ThreadName>ElectraPlayer::MP4 streamer</ThreadName>
+</Thread>
+</Threads>
+</RuntimeProperties>
+<PlatformProperties>
+<PlatformIsRunningWindows>1</PlatformIsRunningWindows>
+<IsRunningOnBattery>true</IsRunningOnBattery>
+<DriveStats.Project.Name>E:/SteamLibrary/steamapps/common/ACE COMBAT 8/Game/Binaries/Win64/</DriveStats.Project.Name>
+<DriveStats.Project.Type>NVMe</DriveStats.Project.Type>
+<DriveStats.Project.FreeSpaceKb>73201044</DriveStats.Project.FreeSpaceKb>
+<DriveStats.PersistentDownload.Name>C:/Users/yua/AppData/Local/BANDAI NAMCO Entertainment/ACE COMBAT 8/Saved/PersistentDownloadDir</DriveStats.PersistentDownload.Name>
+<DriveStats.PersistentDownload.Type>NVMe</DriveStats.PersistentDownload.Type>
+<DriveStats.PersistentDownload.FreeSpaceKb>55258756</DriveStats.PersistentDownload.FreeSpaceKb>
+<PlatformCallbackResult>0</PlatformCallbackResult>
+<CrashTrigger>0</CrashTrigger>
+</PlatformProperties>
+<EngineData>
+<MatchingDPStatus>WindowsNo errors</MatchingDPStatus>
+<RHI.IntegratedGPU>false</RHI.IntegratedGPU>
+<RHI.DriverDenylisted>true</RHI.DriverDenylisted>
+<RHI.D3DDebug>false</RHI.D3DDebug>
+<RHI.Breadcrumbs>false</RHI.Breadcrumbs>
+<RHI.DRED>false</RHI.DRED>
+<RHI.DREDMarkersOnly>true</RHI.DREDMarkersOnly>
+<RHI.DREDContext>false</RHI.DREDContext>
+<RHI.Aftermath>false</RHI.Aftermath>
+<RHI.RHIName>D3D12</RHI.RHIName>
+<RHI.AdapterName>NVIDIA GeForce RTX 5060 Laptop GPU</RHI.AdapterName>
+<RHI.UserDriverVersion>621.47</RHI.UserDriverVersion>
+<RHI.InternalDriverVersion>32.0.16.2147</RHI.InternalDriverVersion>
+<RHI.DriverDate>11-28-2026</RHI.DriverDate>
+<RHI.FeatureLevel>SM6</RHI.FeatureLevel>
+<RHI.GPUVendor>NVIDIA</RHI.GPUVendor>
+<RHI.DeviceId>2D59</RHI.DeviceId>
+<DeviceProfile.Name>Windows</DeviceProfile.Name>
+<Platform.AppHasFocus>true</Platform.AppHasFocus>
+</EngineData>
+<GameData>
+</GameData>
+</FGenericCrashContext>
